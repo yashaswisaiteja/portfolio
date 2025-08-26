@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nukella Yashaswi Sai Teja | Portfolio</title>
+  <style>
+    /* ==== Base ==== */
+    * {margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif;}
+    body {
+      background: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+      transition: background 0.3s, color 0.3s;
+    }
+    body.dark {background: #121212; color: #eee;}
+
+    /* ==== Header ==== */
+    header {
+      background: linear-gradient(135deg, #6a11cb, #2575fc);
+      color: #fff; padding: 60px 20px; text-align: center; position: relative;
+    }
+    header h1 {font-size: 2.5rem; margin-bottom: 10px;}
+    header p {font-size: 1.2rem;}
+    #typing {color: #ffd166; font-weight: bold;}
+
+    .theme-toggle {
+      position: absolute; right: 20px; top: 20px;
+      background: #ffd166; border: none; padding: 8px 12px;
+      border-radius: 8px; cursor: pointer; font-weight: bold;
+      color: #333;
+    }
+
+    /* ==== Navbar ==== */
+    nav {
+      background: #2c3e50;
+      padding: 12px; text-align: center;
+      position: sticky; top: 0; z-index: 100;
+    }
+    nav a {
+      color: #fff; margin: 0 15px; text-decoration: none; font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {color: #ffd166;}
+
+    /* ==== Sections ==== */
+    section {padding: 60px 10%; scroll-margin-top: 70px;}
+    h2 {
+      margin-bottom: 25px;
+      color: #2575fc;
+      font-size: 1.8rem;
+      border-left: 5px solid #6a11cb;
+      padding-left: 10px;
+    }
+    body.dark h2 {color: #ffd166;}
+
+    /* ==== Cards ==== */
+    .skills, .projects, .contact-links {
+      display: flex; flex-wrap: wrap; gap: 20px;
+    }
+    .skill, .project {
+      background: #fff;
+      padding: 20px; border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      flex: 1 1 250px; transition: transform 0.3s, box-shadow 0.3s;
+    }
+    .skill:hover, .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    }
+    body.dark .skill, body.dark .project {background: #1f1f1f; color: #eee;}
+
+    /* ==== Contact ==== */
+    .contact-links a {
+      background: #2575fc; color: white;
+      padding: 10px 18px; border-radius: 8px;
+      text-decoration: none; font-weight: bold;
+      transition: background 0.3s;
+    }
+    .contact-links a:hover {background: #6a11cb;}
+
+    /* ==== Footer ==== */
+    footer {
+      background: #2c3e50; color: #fff;
+      text-align: center; padding: 20px;
+      margin-top: 30px;
+    }
+
+    /* ==== Responsive ==== */
+    @media(max-width:768px){
+      .skills, .projects, .contact-links {flex-direction: column;}
+      nav a {display: inline-block; margin: 8px;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Nukella Yashaswi Sai Teja</h1>
+    <p id="typing"></p>
+    <button class="theme-toggle" onclick="toggleTheme()">🌙 Dark</button>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Science Engineering student passionate about full-stack development, building responsive web applications, and solving programming challenges. I enjoy learning new technologies and applying them in real-world projects.
+        I got 1 start rating in codechef and solved 500+ programs. And i have interest and passsion in drawings, paintings. I acted student coordinator in one event like poster presentation by that I improved by leadership qualities.
+    </p>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <p><strong>Aditya Engineering College</strong>, Surampalem, Andhra Pradesh</p>
+    <p>B.Tech</p>
+    <p>Computer Science and Engineering (2022 - 2026)</p>
+    <p>CGPA: 8.5</p>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="skill">
+      <h3>Technical Hub</h3>
+      <p>Web Development Intern (June 2024 - July 2024)</p>
+      <p>Worked on Weather Forecasting & Analog Clock projects using JavaScript.</p>
+    </div>
+    <div class="skill">
+      <h3>Ediglobe</h3>
+      <p>Web Development Intern (May 2025 - July 2025)</p>
+      <p>Built profile cards project (React.js)</p>
+    </div>
+    <div class="skill">
+      <h3>Ediglobe</h3>
+      <p>Web Development Intern (May 2025 - July 2025)</p>
+      <p>Built College Management System (React, Spring Boot, MySQL).</p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill"><strong>Languages:</strong> Python, Java, C++, C</div>
+      <div class="skill"><strong>Web:</strong> HTML, CSS, JavaScript, React.js, Angular</div>
+      <div class="skill"><strong>Databases:</strong> MySQL, MongoDB</div>
+      <div class="skill"><strong>Tools:</strong> Git, GitHub, VSCode, Figma</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Weather Forecasting</h3>
+        <p>JavaScript-based app showing real-time weather reports with clean UI.</p>
+      </div>
+      <div class="project">
+        <h3>Profile Cards</h3>
+        <p>Responsive web app using React.js to display individual profile cards.</p>
+      </div>
+      <div class="project">
+        <h3>College Management System</h3>
+        <p>Full-stack project using React, Spring Boot, MySQL for student portal.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:yashaswinukella@gmail.com">yashaswinukella@gmail.com</a></p>
+    <p>Phone: <a href="tel:7815984987">7815984987</a></p>
+    <div class="contact-links">
+      <a href="https://github.com/yashaswisaiteja" target="_blank">GitHub</a>
+      <a href="https://leetcode.com/u/yashaswinukella/" target="_blank">LeetCode</a>
+      <a href="https://www.hackerrank.com/profile/22a91a05e8" target="_blank">HackerRank</a>
+      <a href="https://www.linkedin.com/in/yashaswi-sai-teja-nukella-a84159258/" target="_blank">LinkedIn</a>
+      <a href="https://www.codechef.com/users/yashaswi11" target="_blank">CodeChef</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Nukella Yashaswi Sai Teja | Portfolio</p>
+  </footer>
+
+  <script>
+    // Typing animation
+    const roles = ["Web Developer", "React.js Enthusiast", "Full-Stack Learner", "python Developer", "Problem Solver"];
+    let roleIndex = 0, charIndex = 0;
+    const typingElement = document.getElementById("typing");
+
+    function typeEffect() {
+      if (charIndex < roles[roleIndex].length) {
+        typingElement.textContent += roles[roleIndex].charAt(charIndex);
+        charIndex++;
+        setTimeout(typeEffect, 100);
+      } else {
+        setTimeout(eraseEffect, 1500);
+      }
+    }
+
+    function eraseEffect() {
+      if (charIndex > 0) {
+        typingElement.textContent = roles[roleIndex].substring(0, charIndex - 1);
+        charIndex--;
+        setTimeout(eraseEffect, 50);
+      } else {
+        roleIndex = (roleIndex + 1) % roles.length;
+        setTimeout(typeEffect, 300);
+      }
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      typeEffect();
+    });
+
+    // Smooth scrolling
+    document.querySelectorAll("nav a").forEach(anchor => {
+      anchor.addEventListener("click", function(e) {
+        e.preventDefault();
+        document.querySelector(this.getAttribute("href")).scrollIntoView({
+          behavior: "smooth"
+        });
+      });
+    });
+
+    // Theme toggle
+    function toggleTheme() {
+      document.body.classList.toggle("dark");
+      document.querySelector(".theme-toggle").textContent =
+        document.body.classList.contains("dark") ? "☀️ Light" : "🌙 Dark";
+    }
+  </script>
+</body>
+</html>
